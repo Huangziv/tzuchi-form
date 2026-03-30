@@ -169,24 +169,41 @@
                         </div>
                     </div>
                     <div>
+                        <!-- 修改：使用日曆點選器 -->
                         <label class="block text-sm font-bold text-gray-700 mb-2">出生年月日 <span class="text-red-500">*</span></label>
-                        <input type="text" name="dob" placeholder="例：民國95/01/01" required class="input-field">
+                        <input type="date" name="dob" required class="input-field">
                     </div>
                     <div>
-                        <label class="block text-sm font-bold text-gray-700 mb-2">目前就讀學校 / 年級 <span class="text-red-500">*</span></label>
-                        <input type="text" name="school" placeholder="例：三重國中 二年級" required class="input-field">
+                        <!-- 修改：學校獨立欄位 -->
+                        <label class="block text-sm font-bold text-gray-700 mb-2">目前就讀學校 <span class="text-red-500">*</span></label>
+                        <input type="text" name="school" placeholder="例：三重國中" required class="input-field">
                     </div>
                     <div>
-                        <label class="block text-sm font-bold text-gray-700 mb-2">學員手機 <span class="text-red-500">*</span></label>
+                        <!-- 修改：年級獨立欄位改為下拉選單 -->
+                        <label class="block text-sm font-bold text-gray-700 mb-2">年級 <span class="text-red-500">*</span></label>
+                        <select name="grade" required class="input-field">
+                            <option value="">請選擇年級</option>
+                            <option value="暑假後7年級(國一)">暑假後7年級(國一)</option>
+                            <option value="暑假後8年級(國二)">暑假後8年級(國二)</option>
+                            <option value="暑假後9年級(國三)">暑假後9年級(國三)</option>
+                            <option value="暑假後10年級(高一)">暑假後10年級(高一)</option>
+                            <option value="暑假後11年級(高二)">暑假後11年級(高二)</option>
+                            <option value="暑假後12年級(高三)">暑假後12年級(高三)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <!-- 修改：加上提示文字 -->
+                        <label class="block text-sm font-bold text-gray-700 mb-2">學員手機 <span class="text-red-500">*</span> <span class="text-xs font-normal text-gray-500">(如無請填寫家長手機)</span></label>
                         <input type="tel" name="phone" placeholder="09xx-xxx-xxx" required class="input-field">
+                    </div>
+                    <div>
+                        <!-- 身分證字號排版調整 (併入同一列) -->
+                        <label class="block text-sm font-bold text-gray-700 mb-2">身分證字號 <span class="text-red-500">*</span></label>
+                        <input type="text" name="idNumber" placeholder="保險用途" required class="input-field">
                     </div>
                     <div class="md:col-span-2">
                         <label class="block text-sm font-bold text-gray-700 mb-2">通訊地址 <span class="text-red-500">*</span></label>
                         <input type="text" name="address" placeholder="請輸入完整地址" required class="input-field">
-                    </div>
-                    <div class="md:col-span-2">
-                        <label class="block text-sm font-bold text-gray-700 mb-2">身分證字號 <span class="text-red-500">*</span></label>
-                        <input type="text" name="idNumber" placeholder="保險用途" required class="input-field">
                     </div>
                 </div>
             </div>
