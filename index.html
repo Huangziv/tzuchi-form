@@ -654,6 +654,10 @@
                     // 重設鄉鎮市區選項
                     addrDistrict.innerHTML = '<option value="">選擇鄉鎮市區</option>';
                     window.scrollTo({ top: 0, behavior: 'smooth' });
+                } else if (result.status === 'duplicate') {
+                    // 處理重複報名的情況
+                    alert('⚠️ ' + result.message);
+                    document.querySelector('input[name="idNumber"]').focus();
                 } else {
                     alert('報名發生錯誤，請稍後再試。錯誤訊息：' + result.message);
                 }
