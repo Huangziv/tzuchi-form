@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>115年度慈濟三重園區第二十七屆青少年服務隊報名表</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 FontAwesome 圖示 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+            font-family: "Microsoft JhengHei", sans-serif;
+            min-height: 100vh;
+        }
+        
+        /* 自訂進場動畫 */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-fade-up {
+            opacity: 0;
+            animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+
+        /* 卡片共用樣式與懸浮效果 */
+        .form-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-top: 6px solid #f97316;
+            transition: all 0.3s ease;
+        }
+        
+        .form-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -10px rgba(249, 115, 22, 0.2);
+        }
+
+        .section-title {
+            color: #ea580c;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            border-bottom: 2px dashed #fed7aa;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* 輸入框共用樣式 */
+        .input-field {
+            width: 100%;
+            border: 1px solid #fdba74;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            background-color: #fffaf5;
+            transition: all 0.2s ease;
+        }
+        
+        .input-field:focus {
+            outline: none;
+            border-color: #ea580c;
+            box-shadow: 0 0 0 4px rgba(234, 88, 12, 0.15);
+            background-color: #ffffff;
+        }
+
+        /* 標題背景裝飾 */
+        .hero-banner {
+            background: linear-gradient(120deg, #ea580c, #f97316, #fb923c);
+            background-size: 200% 200%;
+            animation: gradientBG 6s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body class="px-4 pb-4 pt-2 md:px-8 md:pb-8 md:pt-4 text-gray-800">
+    <div class="max-w-4xl mx-auto">
+        <!-- 頂部整合區塊：標題與活動簡介 -->
+        <div class="form-card rounded-2xl shadow-lg mb-8 overflow-hidden animate-fade-up">
+            <!-- 標題區 (與資訊無縫接合) -->
+            <div class="hero-banner p-6 md:px-8 md:py-8 text-white relative text-center">
+                <!-- 裝飾背景圓圈 -->
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-white opacity-10 rounded-full blur-2xl"></div>
+                <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-yellow-300 opacity-20 rounded-full blur-xl"></div>
+                
+                <div class="relative z-10">
+                    <h1 class="text-3xl md:text-4xl font-extrabold mb-0 leading-tight drop-shadow-md">
+                        115年度慈濟三重園區<br>第27屆青少年服務隊
+                    </h1>
+                </div>
+            </div>
+
+            <!-- 活動簡介區 -->
+            <div class="p-6 md:p-8 bg-white">
+                <h2 class="text-2xl font-bold text-orange-600 mb-6 text-center">💓 三重慈少熱情招生~~ 💓</h2>
+                <div class="text-gray-700 space-y-4 leading-relaxed">
+                    <p>隨著社會環境的變遷與價值觀的改變，原生於這個網路世代，資訊爆炸的青少年，面對不同的挑戰與未知的未來；因此慈濟三重園區期望培養青少年建立自信與正確的人生觀。</p>
+                    <p>透過投入社區志工的服務工作、涵養本身的善念，使年輕的心能夠了解生命真正的意義，將一顆顆善的種子植入每一位參與的青少年心中，讓社會的未來更多一份美善的希望。</p>
+                    
+                    <div class="bg-orange-50 rounded-xl p-5 my-6 border border-orange-100">
+                        <ul class="space-y-4">
+                            <li><strong class="text-orange-700"><i class="fa-solid fa-hands-holding-child w-6"></i>(一) 在地服務：</strong>透過社區服務關懷,包含訪視與服務、養老院、育幼院關懷、淨山淨灘等課程,使青少年在服務中啟發善心。</li>
+                            <li><strong class="text-orange-700"><i class="fa-solid fa-chalkboard-user w-6"></i>(二) 講師分享：</strong>透過專業講師經驗分享與多年累積的體會說明，配合影片說明，增廣青少年的所見所聞。</li>
+                            <li><strong class="text-orange-700"><i class="fa-solid fa-lightbulb w-6"></i>(三) 反思學習：</strong>透過課程的設計與分享，使學員省思所體會之價值與可改善之處以促進青少年的學習與發展。</li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row gap-6">
+                        <div class="flex-1 bg-gray-50 p-5 rounded-xl border border-gray-200">
+                            <p class="font-bold text-gray-800 mb-3"><i class="fa-solid fa-phone-volume text-orange-500 mr-2"></i>如有任何疑問歡迎聯繫</p>
+                            <ul class="space-y-2 text-sm">
+                                <li>三重園區諮詢櫃檯：(02)29810310</li>
+                                <li>張琴師姐：0936-381-000</li>
+                                <li>或私訊給「三重慈少」粉絲專頁</li>
+                            </ul>
+                        </div>
+                        <div class="flex-1 bg-gray-50 p-5 rounded-xl border border-gray-200">
+                            <p class="font-bold text-gray-800 mb-3"><i class="fa-solid fa-circle-exclamation text-orange-500 mr-2"></i>注意事項</p>
+                            <ul class="space-y-2 text-sm text-gray-600 list-decimal list-inside">
+                                <li>請家長與孩子良性溝通，盡量參與每次課程。</li>
+                                <li>若無法出席課程，不予退費，敬請見諒。</li>
+                                <li>因應疫情關係，課程將視狀況調整內容及服務方式、地點。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <form id="registrationForm" class="space-y-8">
+            <!-- 學員基本資料 -->
+            <div class="form-card rounded-2xl shadow-lg p-6 md:p-8 animate-fade-up delay-100">
+                <h2 class="section-title text-2xl">
+                    <i class="fa-solid fa-user-pen mr-3 bg-orange-100 text-orange-600 p-2 rounded-lg"></i> 學員資料
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">報名階段 <span class="text-red-500">*</span></label>
+                        <select name="level" required class="input-field">
+                            <option value="">請選擇</option>
+                            <option value="初階">🌱 初階</option>
+                            <option value="進階">🌿 進階</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">學員姓名 <span class="text-red-500">*</span></label>
+                        <input type="text" name="name" placeholder="請輸入真實姓名" required class="input-field">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">學員性別 <span class="text-red-500">*</span></label>
+                        <div class="flex space-x-6 p-2 bg-orange-50 rounded-lg border border-orange-100 h-[46px] items-center">
+                            <label class="flex items-center cursor-pointer hover:text-orange-600 transition">
+                                <input type="radio" name="gender" value="男" required class="w-4 h-4 text-orange-600 focus:ring-orange-500 mr-2"> 👦 男
+                            </label>
+                            <label class="flex items-center cursor-pointer hover:text-orange-600 transition">
+                                <input type="radio" name="gender" value="女" required class="w-4 h-4 text-orange-600 focus:ring-orange-500 mr-2"> 👧 女
+                            </label>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">出生年月日 <span class="text-red-500">*</span></label>
+                        <input type="text" name="dob" placeholder="例：民國95/01/01" required class="input-field">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">目前就讀學校 / 年級 <span class="text-red-500">*</span></label>
+                        <input type="text" name="school" placeholder="例：三重國中 二年級" required class="input-field">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">學員手機 <span class="text-red-500">*</span></label>
+                        <input type="tel" name="phone" placeholder="09xx-xxx-xxx" required class="input-field">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">通訊地址 <span class="text-red-500">*</span></label>
+                        <input type="text" name="address" placeholder="請輸入完整地址" required class="input-field">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">身分證字號 <span class="text-red-500">*</span></label>
+                        <input type="text" name="idNumber" placeholder="保險用途" required class="input-field">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 制服尺寸 -->
+            <div class="form-card rounded-2xl shadow-lg p-6 md:p-8 animate-fade-up delay-200">
+                <h2 class="section-title text-2xl">
+                    <i class="fa-solid fa-shirt mr-3 bg-orange-100 text-orange-600 p-2 rounded-lg"></i> 制服尺寸
+                </h2>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                    <div class="col-span-2 md:col-span-1">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">衣服尺寸 <span class="text-red-500">*</span></label>
+                        <select name="shirtSize" required class="input-field text-center">
+                            <option value="">選擇</option>
+                            <option>S</option><option>M</option><option>L</option>
+                            <option>XL</option><option>2L</option><option>3L</option>
+                        </select>
+                    </div>
+                    <div class="col-span-2 md:col-span-1">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">褲子尺寸 <span class="text-red-500">*</span></label>
+                        <select name="pantsSize" required class="input-field text-center">
+                            <option value="">選擇</option>
+                            <option>26</option><option>28</option><option>30</option>
+                            <option>32</option><option>34</option><option>36</option><option>38</option>
+                        </select>
+                    </div>
+                    <div class="col-span-2 md:col-span-1">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">身高 (cm) <span class="text-red-500">*</span></label>
+                        <input type="number" name="height" required class="input-field text-center">
+                    </div>
+                    <div class="col-span-1">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">體重 (kg) <span class="text-red-500">*</span></label>
+                        <input type="number" name="weight" required class="input-field text-center">
+                    </div>
+                    <div class="col-span-1">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">腰圍 (吋) <span class="text-red-500">*</span></label>
+                        <input type="number" name="waist" required class="input-field text-center">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 緊急連絡人 -->
+            <div class="form-card rounded-2xl shadow-lg p-6 md:p-8 animate-fade-up delay-300">
+                <h2 class="section-title text-2xl">
+                    <i class="fa-solid fa-house-chimney-medical mr-3 bg-orange-100 text-orange-600 p-2 rounded-lg"></i> 家長與健康資料
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">家長姓名 <span class="text-red-500">*</span></label>
+                        <input type="text" name="parentName" required class="input-field">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">與學員關係 <span class="text-red-500">*</span></label>
+                        <select name="relation" required class="input-field">
+                            <option value="">請選擇</option>
+                            <option>父</option>
+                            <option>母</option>
+                            <option>其他監護人</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">緊急連絡電話 <span class="text-red-500">*</span></label>
+                        <input type="tel" name="emergencyPhone" placeholder="手機或市話" required class="input-field">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">住家電話</label>
+                        <input type="tel" name="homePhone" class="input-field">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">家長在慈濟身分 <span class="text-red-500">*</span></label>
+                        <select name="tzuchiRole" required class="input-field">
+                            <option value="">請選擇</option>
+                            <option>委員</option><option>慈誠</option><option>榮董</option>
+                            <option>環保志工</option><option>人醫會</option><option>教聯會</option>
+                            <option>慈警會</option><option>會員</option><option>會眾</option>
+                        </select>
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">學員健康狀況 <span class="text-red-500">*</span> <span class="text-xs font-normal text-gray-500">(無特殊狀況請填「無」)</span></label>
+                        <textarea name="health" placeholder="如：藥物過敏、氣喘、心臟病等..." required class="input-field" rows="2"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 學員專長 -->
+            <div class="form-card rounded-2xl shadow-lg p-6 md:p-8 animate-fade-up delay-400">
+                <h2 class="section-title text-2xl">
+                    <i class="fa-solid fa-star mr-3 bg-orange-100 text-orange-600 p-2 rounded-lg"></i> 學員專長
+                </h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 p-2">
+                    <!-- 使用 Tailwind 的 peer class 來做自訂 Checkbox 樣式 -->
+                    <label class="relative flex items-center p-3 rounded-xl border border-orange-200 bg-orange-50 cursor-pointer hover:bg-orange-100 transition">
+                        <input type="checkbox" name="skills" value="美工" class="w-5 h-5 text-orange-600 focus:ring-orange-500 border-gray-300 rounded mr-3">
+                        <span class="font-medium text-gray-700">🎨 美工</span>
+                    </label>
+                    <label class="relative flex items-center p-3 rounded-xl border border-orange-200 bg-orange-50 cursor-pointer hover:bg-orange-100 transition">
+                        <input type="checkbox" name="skills" value="文書" class="w-5 h-5 text-orange-600 focus:ring-orange-500 border-gray-300 rounded mr-3">
+                        <span class="font-medium text-gray-700">📝 文書</span>
+                    </label>
+                    <label class="relative flex items-center p-3 rounded-xl border border-orange-200 bg-orange-50 cursor-pointer hover:bg-orange-100 transition">
+                        <input type="checkbox" name="skills" value="電腦" class="w-5 h-5 text-orange-600 focus:ring-orange-500 border-gray-300 rounded mr-3">
+                        <span class="font-medium text-gray-700">💻 電腦</span>
+                    </label>
+                    <label class="relative flex items-center p-3 rounded-xl border border-orange-200 bg-orange-50 cursor-pointer hover:bg-orange-100 transition">
+                        <input type="checkbox" name="skills" value="英文" class="w-5 h-5 text-orange-600 focus:ring-orange-500 border-gray-300 rounded mr-3">
+                        <span class="font-medium text-gray-700">🔤 英文</span>
+                    </label>
+                    <label class="relative flex items-center p-3 rounded-xl border border-orange-200 bg-orange-50 cursor-pointer hover:bg-orange-100 transition">
+                        <input type="checkbox" name="skills" value="日文" class="w-5 h-5 text-orange-600 focus:ring-orange-500 border-gray-300 rounded mr-3">
+                        <span class="font-medium text-gray-700">🌸 日文</span>
+                    </label>
+                    <label class="relative flex items-center p-3 rounded-xl border border-orange-200 bg-orange-50 cursor-pointer hover:bg-orange-100 transition">
+                        <input type="checkbox" name="skills" value="團康" class="w-5 h-5 text-orange-600 focus:ring-orange-500 border-gray-300 rounded mr-3">
+                        <span class="font-medium text-gray-700">🎉 團康</span>
+                    </label>
+                    <label class="relative flex items-center p-3 rounded-xl border border-orange-200 bg-orange-50 cursor-pointer hover:bg-orange-100 transition">
+                        <input type="checkbox" name="skills" value="舞蹈" class="w-5 h-5 text-orange-600 focus:ring-orange-500 border-gray-300 rounded mr-3">
+                        <span class="font-medium text-gray-700">💃 舞蹈</span>
+                    </label>
+                    <label class="relative flex items-center p-3 rounded-xl border border-orange-200 bg-orange-50 cursor-pointer hover:bg-orange-100 transition">
+                        <input type="checkbox" name="skills" value="樂器" class="w-5 h-5 text-orange-600 focus:ring-orange-500 border-gray-300 rounded mr-3">
+                        <span class="font-medium text-gray-700">🎸 樂器</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- 提交按鈕 -->
+            <div class="flex justify-center pb-16 pt-4 animate-fade-up delay-400">
+                <button type="submit" id="submitBtn" class="group relative overflow-hidden bg-gradient-to-r from-orange-500 to-red-500 text-white font-bold py-4 px-16 rounded-full shadow-[0_10px_20px_rgba(234,88,12,0.3)] hover:shadow-[0_15px_25px_rgba(234,88,12,0.4)] transform hover:-translate-y-1 transition-all duration-300 text-lg">
+                    <span class="relative z-10 flex items-center">
+                        <i class="fa-solid fa-paper-plane mr-2 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i> 
+                        送出報名資料
+                    </span>
+                    <div class="absolute inset-0 h-full w-full bg-gradient-to-r from-red-500 to-orange-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </button>
+            </div>
+        </form>
+
+        <!-- Success Modal (Hidden by default) -->
+        <div id="successModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center hidden z-50">
+            <div class="bg-white p-10 rounded-3xl max-w-md w-full mx-4 text-center shadow-2xl transform scale-95 transition-transform duration-300 relative">
+                <!-- 裝飾 -->
+                <div class="absolute -top-12 left-1/2 transform -translate-x-1/2 bg-green-500 text-white w-24 h-24 rounded-full border-4 border-white flex items-center justify-center text-5xl shadow-lg">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                
+                <h3 class="text-2xl font-extrabold text-gray-800 mt-10 mb-2">報名成功！</h3>
+                <p class="text-gray-500 mb-6">感謝您的參與，期待與您相見。</p>
+                
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 border border-orange-200 rounded-2xl p-6 mb-8 shadow-inner">
+                    <p class="text-sm text-gray-600 mb-2 font-medium">您的專屬報名序號</p>
+                    <p id="sequenceNumberDisplay" class="text-3xl font-black text-orange-600 tracking-wider font-mono"></p>
+                </div>
+
+                <button onclick="closeModal()" class="w-full bg-gray-900 hover:bg-gray-800 text-white font-bold py-3 px-6 rounded-xl transition duration-200 shadow-md">
+                    關閉視窗
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 【重要】請將下方引號內的網址替換成您的 Google Apps Script 部署網址
+        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz9yAo7dmBBrENFMZ4ezpiW8LHsrvzajUPgFc2I3l_25eLSA1s_XOFxUPpu3AAW0oPZ/exec';
+
+        function closeModal() {
+            document.getElementById('successModal').classList.add('hidden');
+        }
+
+        document.getElementById('registrationForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const submitBtn = document.getElementById('submitBtn');
+            const originalBtnText = submitBtn.innerHTML;
+            
+            // 防止重複提交並顯示載入中
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="relative z-10 flex items-center"><i class="fa-solid fa-circle-notch fa-spin mr-2"></i> 資料傳送中...</span>';
+            submitBtn.classList.add('opacity-70', 'cursor-not-allowed');
+            submitBtn.classList.remove('hover:-translate-y-1', 'hover:shadow-[0_15px_25px_rgba(234,88,12,0.4)]');
+
+            try {
+                // 收集表單資料
+                const formData = new FormData(this);
+                // 特殊處理多選的 checkbox
+                const skills = formData.getAll('skills').join(', ');
+                formData.set('skills', skills);
+
+                // 將 FormData 轉為 URLSearchParams 送給 Google Apps Script
+                const data = new URLSearchParams();
+                for (const pair of formData) {
+                    data.append(pair[0], pair[1]);
+                }
+
+                // 傳送資料到 Google Apps Script
+                const response = await fetch(GOOGLE_SCRIPT_URL, {
+                    method: 'POST',
+                    body: data,
+                });
+
+                const result = await response.json();
+
+                if (result.status === 'success') {
+                    // 顯示回傳的序號
+                    document.getElementById('sequenceNumberDisplay').textContent = result.sequenceId;
+                    
+                    // 顯示 Modal 加上彈出動畫
+                    const modal = document.getElementById('successModal');
+                    modal.classList.remove('hidden');
+                    setTimeout(() => {
+                        modal.querySelector('div').classList.remove('scale-95');
+                        modal.querySelector('div').classList.add('scale-100');
+                    }, 10);
+                    
+                    // 清空表單
+                    this.reset();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                } else {
+                    alert('報名發生錯誤，請稍後再試。錯誤訊息：' + result.message);
+                }
+            } catch (error) {
+                console.error('Error!', error.message);
+                alert('連線失敗，請檢查網路連線或稍後再試。');
+            } finally {
+                // 恢復按鈕狀態
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnText;
+                submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+                submitBtn.classList.add('hover:-translate-y-1', 'hover:shadow-[0_15px_25px_rgba(234,88,12,0.4)]');
+            }
+        });
+    </script>
+</body>
+</html>
